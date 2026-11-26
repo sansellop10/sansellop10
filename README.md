@@ -2,7 +2,7 @@
 
 
 ## Sobre mí...
-Soy un estudiante de informatica y que al finalizar DAM su ansia de conocimiento le llevo a interesarse por el mundo del desarrollo web. Actualmente estoy cusrando el grado superior de DAW y espero poder labrarme un buen futuro con todo lo que puedo hacer y sigo aprendiendo.
+Soy un estudiante de informatica que al finalizar DAM su ansia de conocimiento le llevo a interesarse por el mundo del desarrollo web. Actualmente estoy cusrando el grado superior de DAW y espero poder labrarme un buen futuro con todo lo que puedo hacer y voy aprendiendo.
 
 Soy un firme creyente de que **la tecnología adecuada para el problema adecuado** es la clave del éxito. Por eso, mi caja de herramientas es versátil: desde tejer UI modernas con **Compose**, hasta construir soluciones rápidas con **Flutter** o sumergirme en la lógica pura de **Python** o el backend con **Java**. No temo a los desafíos complejos ni a aprender una nueva sintaxis si eso me permite resolver un problema de forma elegante.
 
