@@ -6,13 +6,13 @@ Soy un estudiante de informatica de que al finalizar DAM su ansia de conocimient
 
 Soy un firme creyente de que **la tecnología adecuada para el problema adecuado** es la clave del éxito. Por eso, mi caja de herramientas es versátil: desde tejer UI modernas con **Compose**, hasta construir soluciones rápidas con **Flutter** o sumergirme en la lógica pura de **Python** o el backend con **Java**. No temo a los desafíos complejos ni a aprender una nueva sintaxis si eso me permite resolver un problema de forma elegante.
 
-* 🔭 Actualmente estoy enfocado en: **DAW**
-* 🌱 Aprendiendo constantemente sobre: **JavaScript o C++**
-* 💬 Pregúntame sobre: **Android, Flutter o por qué SQL es amor/odio**.
+* Actualmente estoy enfocado en: **DAW**
+* Aprendiendo constantemente sobre: **JavaScript o C++**
+* Pregúntame sobre: **Android, Flutter o por qué SQL es amor/odio**.
 
 ---
 
-## 🛠️ Mis habilidades
+## Mis habilidades
 
 <table align="center">
   <tr>
@@ -29,16 +29,12 @@ Soy un firme creyente de que **la tecnología adecuada para el problema adecuado
       <br>Python
     </td>
     <td align="center" width="96">
+      <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
+      <br>Flutter
+    </td>
+    <td align="center" width="96">
       <img src="https://skillicons.dev/icons?i=dart" width="48" height="48" alt="Dart" />
       <br>Dart
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="SQL" />
-      <br>SQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=cpp" width="48" height="48" alt="C++" />
-      <br>C++
     </td>
   </tr>
   <tr>
@@ -47,43 +43,33 @@ Soy un firme creyente de que **la tecnología adecuada para el problema adecuado
       <br>Android Studio
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jetpackcompose/jetpackcompose-original.svg" width="48" height="48" alt="Compose" />
-      <br>Compose
+      <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="SQL" />
+      <br>SQL
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" />
-      <br>Flutter
+      <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML" />
+      <br>HTML
     </td>
     <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" alt="VS Code" />
-      <br>VS Code
+      <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS" />
+      <br>CSS
     </td>
     <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/netbeans/netbeans-original.svg" width="48" height="48" alt="NetBeans" />
-      <br>NetBeans
-    </td>
-    <td align="center" width="96">
-      <img src="https://skillicons.dev/icons?i=idea" width="48" height="48" alt="Intellij" />
-      <br>IntelliJ Idea
+      <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" />
+      <br>JavaScript
     </td>
   </tr>
 </table>
 
 ---
 
-## 📫 Hablemos
+## Hablemos
 
 ¿Tienes un proyecto en mente, quieres colaborar o simplemente charlar sobre el futuro del desarrollo móvil? ¡Contáctame!
 
 <p align="center">
-  <a href="[LINK_A_TU_LINKEDIN]">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:[TU_EMAIL]">
+  <a href="mailto:[santiselva2022@gmail.com]">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="[LINK_A_TU_PORTAFOLIO_WEB_SI_TIENES]">
-    <img src="https://img.shields.io/badge/Portafolio-000000?style=for-the-badge&logo=about.me&logoColor=white" alt="Portafolio" />
   </a>
 </p>
 
